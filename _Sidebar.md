@@ -4,13 +4,15 @@
 
 ## FrontEnd
 
--   [FrontEnd Doc](https://github.com/Gachon-LDC/front_end/wiki)
--   [FrontEnd Repository](https://github.com/Gachon-LDC/front_end)
+<ul>
+<li><a href = "https://github.com/Gachon-LDC/front_end">BackEnd Repository</a>
+<li><a href = "https://github.com/Gachon-LDC/.github/wiki/doc_frontend">BackEnd Doc</a>
+</ul>
 
 ## BackEnd
 
 <ul>
-<li><a href = "https://github.com/Gachon-LDC/Back-End/wiki/">BackEnd Repository</a>
+<li><a href = "https://github.com/Gachon-LDC/Back-End/">BackEnd Repository</a>
 <li><a href = "https://github.com/Gachon-LDC/.github/wiki/doc_backend">BackEnd Doc</a>
 </ul>
 <details>
