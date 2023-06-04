@@ -14,8 +14,8 @@
 # Documents
 
 -   [develop plan](./plan.md)
--   [Backend](https://github.com/Gachon-LDC/Back-End/wiki)
--   [Frontend](https://github.com/Gachon-LDC/front_end/wiki)
+-   [Backend](https://github.com/Gachon-LDC/.github/wiki/doc_backend)
+-   [Frontend](https://github.com/Gachon-LDC/.github/wiki/doc_frontend)
 
 # Repositories
 

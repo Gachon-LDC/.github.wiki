@@ -30,4 +30,4 @@ API Documentation For [LDC Project](https://github.com/Gachon-LDC)
 
 ---
 
-![erd](./erd.png)
+![erd](./backend/erd.png)
