@@ -5,8 +5,8 @@
 ## FrontEnd
 
 <ul>
-<li><a href = "https://github.com/Gachon-LDC/front_end">BackEnd Repository</a>
-<li><a href = "https://github.com/Gachon-LDC/.github/wiki/doc_frontend">BackEnd Doc</a>
+<li><a href = "https://github.com/Gachon-LDC/front_end">FrontEnd Repository</a>
+<li><a href = "https://github.com/Gachon-LDC/.github/wiki/doc_frontend">FrontEnd Doc</a>
 </ul>
 
 ## BackEnd
