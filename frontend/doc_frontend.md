@@ -43,7 +43,8 @@ All renders are inside Context
 
 ## Services 
 <img width="258" alt="image" src="https://github.com/Gachon-LDC/.github/assets/60805546/2011bcdd-ece6-49c2-b374-971c3b7a3e65">
-he part responsible for communicating with each server through REST API and axios is handled in service.js, while API response and API call functions are processed in context.js to be accessed by all child pages through context.
+
+The part responsible for communicating with each server through REST API and axios is handled in service.js, while API response and API call functions are processed in context.js to be accessed by all child pages through context.
 
  APIs and other sensitive information are managed globally through an environment (env) file, avoiding hardcoding.
 
@@ -51,3 +52,16 @@ he part responsible for communicating with each server through REST API and axio
 - canvas-confetti
 - react-webcam
 - react-bootstrap
+
+## Basic UI
+- LOGIN
+<img width="1174" alt="image" src="https://github.com/Gachon-LDC/.github/assets/60805546/cdc4dec4-5beb-48e2-8d39-bcefbd5f88bf">
+
+- HOME
+<img width="1083" alt="image" src="https://github.com/Gachon-LDC/.github/assets/60805546/b618ab97-88b5-47bb-8374-5af6d785467a">
+
+- POST
+<img width="1162" alt="image" src="https://github.com/Gachon-LDC/.github/assets/60805546/d0df70a6-7f25-4709-a1e8-5b2aecca6695">
+
+- RESULTS
+<img width="843" alt="image" src="https://github.com/Gachon-LDC/.github/assets/60805546/25d8dc9f-e16a-4b59-9677-67fe3b75d9b9">
