@@ -1,5 +1,8 @@
-## Environment 
-> npm 8.13.2 node v16.15.1
+## Environment
+|name|version|
+|--|--| 
+|npm|8.13.2|
+|node|16.15.1|
 
 ## Project Directory 
 <img width="550" alt="image" src="https://github.com/Gachon-LDC/.github/assets/60805546/34d65004-85f7-4c93-97d2-832dc50ba7a8">
