@@ -25,7 +25,10 @@ git clone https://github.com/Gachon-LDC/Back-End.git
 cd Back-End
 bash ./setup.sh
 pipenv install
+pipenv shell
+python manage.py migrate
 ```
+place `weight.pth ` on `Back-End/model` directory
 ## endpoints
 
 -   [auth](./api_auth)
