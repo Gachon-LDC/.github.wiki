@@ -1,7 +1,7 @@
 # LDC (Learn Dance Challenge)
 
 -   [ldc live server](https://ldc.insiro.me)
-
+-   [ppt presentation](https://youtu.be/TTl6tFalaLY)
 # Team Members
 
 | name   | github                                      | part                |
@@ -16,7 +16,6 @@
 -   [develop plan](https://github.com/Gachon-LDC/.github/wiki/plan)
 -   [Backend](https://github.com/Gachon-LDC/.github/wiki/doc_backend)
 -   [Frontend](https://github.com/Gachon-LDC/.github/wiki/doc_frontend)
--   [ppt presentation](https://youtu.be/TTl6tFalaLY)
 # Repositories
 
 -   [BackEnd](https://github.com/Gachon-LDC/Back-End)
