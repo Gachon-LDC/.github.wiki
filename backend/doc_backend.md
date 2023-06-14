@@ -15,9 +15,9 @@ Backend Documentation For [LDC Project](https://github.com/Gachon-LDC)
 
 ### varaibles
 
--   {{url}} hostname to ldc server  
+-   `{{url}}` hostname to ldc server  
     ex) ldc.com
--   {{varaible}} object id
+-   `{{varaible}}` object_id
 ## Installation
 this project's dependancies are locked on pipenv file
 ```bash
