@@ -4,7 +4,7 @@
 
 ---
 
-API Documentation For [LDC Project](https://github.com/Gachon-LDC)
+Backend Documentation For [LDC Project](https://github.com/Gachon-LDC)
 
 ## Tested Envirorment
 
@@ -18,7 +18,14 @@ API Documentation For [LDC Project](https://github.com/Gachon-LDC)
 -   {{url}} hostname to ldc server  
     ex) ldc.com
 -   {{varaible}} object id
-
+## Installation
+this project's dependancies are locked on pipenv file
+```bash
+git clone https://github.com/Gachon-LDC/Back-End.git
+cd Back-End
+bash ./setup.sh
+pipenv install
+```
 ## endpoints
 
 -   [auth](./api_auth)
